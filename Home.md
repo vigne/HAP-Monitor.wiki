@@ -2,7 +2,8 @@
 
 * Support for multiple HAProxy instances
 * Set polling interval
-* Reports evert stat that is a number
+* Reports every stat that is a number
+* Reports zero values in case that proxy is down
 
 # Planed ToDos
 
